@@ -33,6 +33,11 @@ public class MenuPrincipal extends Application {
         bt3 = new Button("Piedra, papel o tijera");
         bt4 = new Button("Quiz");
 
+        bt1.setOnAction(e -> abrir(new ContadorDeClicks(), stage));
+        bt2.setOnAction(e -> abrir(new CalculadoraDeDosNumeros(), stage));
+        bt3.setOnAction(e -> abrir(new PiedraPapelOTijera(), stage));
+        bt4.setOnAction(e -> abrir(new Quiz(), stage));
+
         VBox botones = new VBox(10, bt1, bt2, bt3, bt4);
         botones.setAlignment(Pos.CENTER);
 
@@ -45,5 +50,13 @@ public class MenuPrincipal extends Application {
         scene = new Scene(root, 640, 480);
         stage.setScene(scene);
         stage.show();
+    }
+
+    private void abrir(Application juego, Stage stage) {
+        try {
+            juego.start(stage);
+        } catch (Exception ex) {
+            ex.printStackTrace();
+        }
     }
 }
