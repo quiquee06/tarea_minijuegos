@@ -30,9 +30,9 @@ public class PiedraPapelOTijera extends Application {
         Button papel = new Button("Papel");
         Button tijera = new Button("Tijera");
 
-        piedra.setOnAction(e -> jugar("Piedra"));
-        papel.setOnAction(e -> jugar("Papel"));
-        tijera.setOnAction(e -> jugar("Tijera"));
+        piedra.setOnAction(e -> funcionalidad("Piedra"));
+        papel.setOnAction(e -> funcionalidad("Papel"));
+        tijera.setOnAction(e -> funcionalidad("Tijera"));
 
         HBox botones = new HBox(10);
 
