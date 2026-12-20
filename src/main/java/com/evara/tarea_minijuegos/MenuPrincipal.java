@@ -29,7 +29,7 @@ public class MenuPrincipal extends Application {
         lblMenu = new Label("Menú principal");
 
         bt1 = new Button("Contador de clicks");
-        bt2 = new Button("Calculadora");
+        bt2 = new Button("Calculadora de dos números");
         bt3 = new Button("Piedra, papel o tijera");
         bt4 = new Button("Quiz");
 
